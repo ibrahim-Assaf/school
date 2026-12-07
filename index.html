@@ -88,9 +88,26 @@
             0% { background-position: 200% 0; }
             100% { background-position: -200% 0; }
         }
+
+        /* Shake animation for invalid password */
+        @keyframes shakeInput {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-8px); }
+            40%, 80% { transform: translateX(8px); }
+        }
+        .animate-shake {
+            animation: shakeInput 0.4s ease-in-out;
+        }
     </style>
 </head>
 <body class="text-slate-100 flex items-center justify-center p-4 sm:p-6 relative overflow-x-hidden selection:bg-brand-500 selection:text-white">
+
+    <!-- Admin Quick Access Button (Top Corner) -->
+    <button onclick="openAdminModal()" 
+            class="fixed top-4 left-4 z-30 flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 hover:bg-rose-600/30 border border-white/15 text-slate-300 hover:text-white text-xs font-semibold backdrop-blur-md transition-all shadow-lg hover:shadow-rose-500/20 group">
+        <i class="fa-solid fa-lock text-rose-400 group-hover:scale-110 transition-transform"></i>
+        <span>دخول الإدارة</span>
+    </button>
 
     <!-- Background Atmospheric Lighting -->
     <div class="glow-blob w-72 h-72 sm:w-96 sm:h-96 bg-brand-600 top-5 -right-10"></div>
@@ -233,8 +250,138 @@
 
     </main>
 
+    <!-- Admin Login Modal -->
+    <div id="adminModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md hidden transition-opacity duration-300">
+        <div class="relative w-full max-w-sm bg-slate-900/95 border border-white/15 rounded-3xl p-6 sm:p-8 shadow-2xl text-center transform transition-all">
+            <!-- Close Button -->
+            <button onclick="closeAdminModal()" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-slate-400 hover:text-white transition-colors">
+                <i class="fa-solid fa-xmark text-sm"></i>
+            </button>
+
+            <!-- Icon -->
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-gradient-to-tr from-rose-500 to-indigo-600 flex items-center justify-center text-white text-xl shadow-lg shadow-rose-500/30">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <h3 class="text-lg font-bold text-white mb-1">تسجيل دخول المسؤول</h3>
+            <p class="text-xs text-slate-400 mb-5">يرجى كتابة رمز المرور للوصول إلى لوحة المتجر الرئيسية</p>
+
+            <!-- Form -->
+            <form onsubmit="handleAdminAuth(event)" class="space-y-4">
+                <div class="relative text-right" id="passwordContainer">
+                    <label class="block text-xs font-medium text-slate-300 mb-1.5">كلمة مرور الإدارة:</label>
+                    <div class="relative">
+                        <input type="password" 
+                               id="adminPassword" 
+                               placeholder="أدخل رمز المرور..." 
+                               class="w-full bg-white/5 border border-white/15 rounded-xl py-2.5 pr-10 pl-10 text-sm text-center font-mono tracking-widest text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-rose-500 focus:bg-white/10 transition-all">
+                        <i class="fa-solid fa-key absolute right-3.5 top-3.5 text-slate-400 text-xs"></i>
+                        <button type="button" onclick="togglePassVisibility()" class="absolute left-3.5 top-3 text-slate-400 hover:text-white transition-colors">
+                            <i id="toggleEyeIcon" class="fa-regular fa-eye text-xs"></i>
+                        </button>
+                    </div>
+                    <p id="authErrorMsg" class="hidden text-[11px] text-rose-400 font-semibold mt-1.5 text-right flex items-center gap-1">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span>كلمة المرور غير صحيحة، يرجى المحاولة ثانية.</span>
+                    </p>
+                </div>
+
+                <div id="authSuccessMsg" class="hidden py-2 px-3 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold">
+                    <i class="fa-solid fa-circle-check ml-1"></i> تم التحقق بنجاح! جاري تحويلك للمتجر...
+                </div>
+
+                <button type="submit" 
+                        id="submitLoginBtn"
+                        class="w-full py-2.5 rounded-xl bg-gradient-to-r from-rose-600 to-indigo-600 hover:from-rose-500 hover:to-indigo-500 text-white font-bold text-xs shadow-lg shadow-rose-600/30 transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-arrow-right-to-bracket text-xs"></i>
+                    <span>تأكيد والدخول</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
     <!-- Countdown & Notification Script -->
     <script>
+        // Admin Login Management
+        const ADMIN_PIN = "121212";
+        const REDIRECT_TARGET = "code_artifact (12).html";
+
+        function openAdminModal() {
+            const modal = document.getElementById('adminModal');
+            modal.classList.remove('hidden');
+            const passInput = document.getElementById('adminPassword');
+            passInput.value = '';
+            hideError();
+            document.getElementById('authSuccessMsg').classList.add('hidden');
+            setTimeout(() => passInput.focus(), 150);
+        }
+
+        function closeAdminModal() {
+            document.getElementById('adminModal').classList.add('hidden');
+            hideError();
+        }
+
+        function togglePassVisibility() {
+            const passInput = document.getElementById('adminPassword');
+            const icon = document.getElementById('toggleEyeIcon');
+            if (passInput.type === 'password') {
+                passInput.type = 'text';
+                icon.classList.remove('fa-eye');
+                icon.classList.add('fa-eye-slash');
+            } else {
+                passInput.type = 'password';
+                icon.classList.remove('fa-eye-slash');
+                icon.classList.add('fa-eye');
+            }
+        }
+
+        function hideError() {
+            const passInput = document.getElementById('adminPassword');
+            const errorMsg = document.getElementById('authErrorMsg');
+            passInput.classList.remove('border-rose-500', 'animate-shake');
+            errorMsg.classList.add('hidden');
+        }
+
+        function handleAdminAuth(e) {
+            e.preventDefault();
+            const passInput = document.getElementById('adminPassword');
+            const entered = passInput.value.trim();
+            const errorMsg = document.getElementById('authErrorMsg');
+            const successMsg = document.getElementById('authSuccessMsg');
+            const submitBtn = document.getElementById('submitLoginBtn');
+
+            if (entered === ADMIN_PIN) {
+                // Success
+                hideError();
+                passInput.classList.add('border-emerald-500');
+                successMsg.classList.remove('hidden');
+                submitBtn.disabled = true;
+                submitBtn.classList.add('opacity-75');
+
+                setTimeout(() => {
+                    window.location.href = REDIRECT_TARGET;
+                }, 1000);
+            } else {
+                // Failure
+                errorMsg.classList.remove('hidden');
+                passInput.classList.add('border-rose-500', 'animate-shake');
+                passInput.focus();
+                passInput.select();
+
+                setTimeout(() => {
+                    passInput.classList.remove('animate-shake');
+                }, 500);
+            }
+        }
+
+        // Close modal on escape or clicking outside
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeAdminModal();
+        });
+        document.getElementById('adminModal').addEventListener('click', (e) => {
+            if (e.target.id === 'adminModal') closeAdminModal();
+        });
+
         // Set launch deadline (e.g., 3 days from now)
         const targetDate = new Date();
         targetDate.setDate(targetDate.getDate() + 3);
