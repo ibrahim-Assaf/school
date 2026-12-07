@@ -1,0 +1,2010 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>متجر المرام لمستحضرات التجميل | Al-Maram Cosmetics</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fff1f5',
+                            100: '#ffe4ec',
+                            200: '#fecddc',
+                            300: '#fea3be',
+                            400: '#fc6896',
+                            500: '#f43f75',
+                            600: '#e11d58',
+                            700: '#be1245',
+                            800: '#9e123c',
+                            900: '#841336',
+                        },
+                        gold: {
+                            400: '#f6d365',
+                            500: '#d4af37',
+                            600: '#aa8c2c',
+                        },
+                        cham: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#075985',
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #faf6f8;
+            color: #272023;
+            -webkit-tap-highlight-color: transparent;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdf2f4;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #f4729b;
+            border-radius: 999px;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .luxury-gradient {
+            background: linear-gradient(135deg, #9e123c 0%, #e11d58 50%, #f43f75 100%);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #d4af37 0%, #f9e295 50%, #aa8c2c 100%);
+        }
+        .cham-gradient {
+            background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+        }
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printableInvoice, #printableInvoice * {
+                visibility: visible;
+            }
+            #printableInvoice {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                margin: 0;
+                padding: 10px;
+            }
+            .no-print {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="selection:bg-brand-500 selection:text-white pb-24 md:pb-10">
+
+    <!-- Top Announcement Ticker -->
+    <div class="bg-gradient-to-r from-brand-900 via-brand-800 to-brand-900 text-white text-xs py-2 px-3 text-center border-b border-brand-700/60 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 font-bold mx-auto text-[11px] sm:text-xs">
+                <i class="fa-solid fa-sparkles text-amber-300 animate-pulse"></i>
+                متجر المرام: شحن رصيد شام كاش فوري + توصيل لجميع المحافظات السورية + تأكيد واتساب مباشر!
+            </span>
+            <a href="tel:+963988571912" class="hidden md:flex items-center gap-1 text-[11px] text-pink-200 hover:text-white">
+                <i class="fa-solid fa-phone text-amber-300"></i> +963988571912
+            </a>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-pink-100 sticky top-7 z-30 shadow-xs">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+                
+                <!-- Logo -->
+                <div class="flex items-center gap-2 sm:gap-3 cursor-pointer shrink-0" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl gold-gradient flex items-center justify-center text-white shadow-md shadow-amber-200/50">
+                        <i class="fa-solid fa-crown text-xl sm:text-2xl drop-shadow"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-xl sm:text-2xl font-black text-gray-900 tracking-tight font-cairo">الـمَـرَام</span>
+                            <span class="text-[9px] sm:text-[10px] px-1.5 py-0.5 rounded bg-brand-100 text-brand-700 font-bold border border-brand-200">BEAUTY</span>
+                        </div>
+                        <span class="text-[10px] text-gray-500 hidden sm:block">لمستحضرات التجميل والعناية الفاخرة</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Search Bar -->
+                <div class="hidden md:flex flex-1 max-w-md mx-4">
+                    <div class="relative w-full">
+                        <input type="text" id="desktopSearchInput" oninput="handleSearch(this.value)" placeholder="ابحثي عن سيروم، عطر، مكياج، حمرة، كريم..." 
+                               class="w-full bg-pink-50/60 border border-pink-200 rounded-2xl py-2.5 pr-11 pl-4 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-brand-400 focus:bg-white transition-all text-gray-800">
+                        <i class="fa-solid fa-magnifying-glass absolute right-4 top-3 text-pink-400 text-sm"></i>
+                    </div>
+                </div>
+
+                <!-- Header Actions (Cham Cash, Wishlist, Cart) -->
+                <div class="flex items-center gap-1.5 sm:gap-2.5">
+                    
+                    <!-- Cham Cash Wallet Button -->
+                    <button onclick="openWalletModal()" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-cham-50 border border-cham-500/30 hover:bg-cham-500 hover:text-white transition-all text-cham-700 shadow-2xs group">
+                        <div class="w-7 h-7 rounded-lg bg-cham-500 text-white flex items-center justify-center text-xs group-hover:bg-white group-hover:text-cham-600 transition-colors">
+                            <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <div class="text-right">
+                            <span class="block text-[9px] text-gray-500 group-hover:text-cham-100 leading-tight">شام كاش</span>
+                            <span id="headerWalletBalance" class="text-[11px] sm:text-xs font-bold text-cham-700 group-hover:text-white font-mono leading-tight">0 ل.س</span>
+                        </div>
+                    </button>
+
+                    <!-- Wishlist button (desktop) -->
+                    <button onclick="openWishlistModal()" class="hidden sm:flex relative p-2.5 rounded-xl bg-pink-50 hover:bg-pink-100 text-brand-700 border border-pink-200 transition-all" title="المفضلة">
+                        <i class="fa-regular fa-heart text-base"></i>
+                        <span id="wishlistBadge" class="absolute -top-1.5 -left-1.5 w-5 h-5 rounded-full bg-amber-500 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+                    </button>
+
+                    <!-- Cart Drawer Button -->
+                    <button onclick="toggleCartDrawer(true)" class="relative p-2 sm:p-2.5 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-700 border border-brand-200 transition-all flex items-center gap-1.5 shadow-2xs">
+                        <i class="fa-solid fa-bag-shopping text-base sm:text-lg"></i>
+                        <span class="hidden sm:inline text-xs font-bold">السلة</span>
+                        <span id="headerCartBadge" class="w-5 h-5 rounded-full bg-brand-600 text-white text-[11px] font-bold flex items-center justify-center shadow-xs">0</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Mobile Quick Search Bar -->
+            <div class="md:hidden pb-2.5 pt-1">
+                <div class="relative w-full">
+                    <input type="text" id="mobileSearchInput" oninput="handleSearch(this.value)" placeholder="ابحثي بين أكثر من 40 منتج تجميلي..." 
+                           class="w-full bg-pink-50/70 border border-pink-200/90 rounded-xl py-2 pr-10 pl-3 text-xs focus:outline-none focus:ring-2 focus:ring-brand-400">
+                    <i class="fa-solid fa-magnifying-glass absolute right-3.5 top-2.5 text-pink-400 text-xs"></i>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Horizontal Categories Bar (Optimized for Mobile Swipe) -->
+    <div class="bg-white border-b border-pink-100 sticky top-24 md:top-28 z-20 shadow-2xs">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6">
+            <div class="flex items-center gap-2 py-2.5 overflow-x-auto hide-scrollbar whitespace-nowrap">
+                <button onclick="filterCategory('all')" class="cat-pill active px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-brand-600 text-white shrink-0 shadow-2xs" data-cat="all">
+                    <i class="fa-solid fa-border-all ml-1"></i> جميع المنتجات (40+)
+                </button>
+                <button onclick="filterCategory('skincare')" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-gray-100 text-gray-700 hover:bg-pink-100 hover:text-brand-600 shrink-0" data-cat="skincare">
+                    <i class="fa-solid fa-pump-soap ml-1 text-brand-500"></i> العناية بالبشرة
+                </button>
+                <button onclick="filterCategory('makeup')" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-gray-100 text-gray-700 hover:bg-pink-100 hover:text-brand-600 shrink-0" data-cat="makeup">
+                    <i class="fa-solid fa-paintbrush ml-1 text-brand-500"></i> المكياج والتجميل
+                </button>
+                <button onclick="filterCategory('haircare')" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-gray-100 text-gray-700 hover:bg-pink-100 hover:text-brand-600 shrink-0" data-cat="haircare">
+                    <i class="fa-solid fa-spa ml-1 text-brand-500"></i> العناية بالشعر
+                </button>
+                <button onclick="filterCategory('perfumes')" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-gray-100 text-gray-700 hover:bg-pink-100 hover:text-brand-600 shrink-0" data-cat="perfumes">
+                    <i class="fa-solid fa-spray-can-sparkles ml-1 text-brand-500"></i> العطور الفاخرة
+                </button>
+                <button onclick="filterCategory('bodycare')" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-gray-100 text-gray-700 hover:bg-pink-100 hover:text-brand-600 shrink-0" data-cat="bodycare">
+                    <i class="fa-solid fa-heart ml-1 text-brand-500"></i> العناية بالجسم
+                </button>
+                <button onclick="filterCategory('tools')" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-gray-100 text-gray-700 hover:bg-pink-100 hover:text-brand-600 shrink-0" data-cat="tools">
+                    <i class="fa-solid fa-wand-magic-sparkles ml-1 text-brand-500"></i> أدوات وأجهزة الجمال
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Banner with Mobile Optimization -->
+    <section class="relative bg-gradient-to-b from-brand-50/70 via-white to-pink-50/30 py-6 sm:py-10 border-b border-pink-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                
+                <div class="lg:col-span-8 text-right space-y-3 sm:space-y-4">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-brand-200 text-brand-700 text-[11px] sm:text-xs font-bold shadow-2xs">
+                        <span class="w-2 h-2 rounded-full bg-brand-500 animate-ping"></span>
+                        <span>مجموعة 2026 الحصرية المتوفرة في سوريا</span>
+                    </div>
+
+                    <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-gray-900 leading-tight">
+                        جمالكِ يبدأ من هنا مع <br class="hidden sm:inline">
+                        <span class="text-transparent bg-clip-text luxury-gradient">متجر المرام لمستحضرات التجميل</span>
+                    </h1>
+
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed max-w-xl">
+                        أكثر من 40 منتجاً أصلياً ومختاراً بعناية لأجلكِ. فواتير رسمية فورية، تحويل وتأكيد مباشر عبر الواتساب على الرقم 
+                        <span class="font-bold font-mono text-brand-700 dir-ltr inline-block">+963988571912</span>، ودفع حصري وآمن بمحفظة شام كاش!
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                        <a href="#catalogSection" class="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl luxury-gradient text-white font-bold text-xs sm:text-sm shadow-md shadow-brand-500/20 hover:opacity-95 transition-all flex items-center gap-2">
+                            <span>تصفحي المنتجات الآن</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                        <button onclick="openWalletModal()" class="px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl bg-cham-50 text-cham-700 font-bold text-xs sm:text-sm border border-cham-500/30 hover:bg-cham-100 transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-plus-circle text-cham-500"></i>
+                            <span>شحن رصيد شام كاش</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Cham Cash Feature Spotlight Card -->
+                <div class="lg:col-span-4">
+                    <div class="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-5 border border-pink-200/70 shadow-lg relative overflow-hidden">
+                        <div class="absolute -top-10 -left-10 w-32 h-32 rounded-full bg-cham-50 blur-xl pointer-events-none"></div>
+                        <div class="flex items-center justify-between pb-3 border-b border-gray-100">
+                            <div class="flex items-center gap-2">
+                                <span class="w-8 h-8 rounded-lg bg-cham-500 text-white flex items-center justify-center text-xs">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </span>
+                                <div>
+                                    <h4 class="text-xs font-bold text-gray-900">حساب شام كاش للمتجر</h4>
+                                    <span class="text-[10px] text-emerald-600 font-medium">معتمد للتعبئة والشحن</span>
+                                </div>
+                            </div>
+                            <span class="text-[10px] bg-emerald-50 text-emerald-700 px-2 py-0.5 rounded-full font-bold">فوري 24/7</span>
+                        </div>
+
+                        <div class="bg-cham-50/70 rounded-xl p-3 my-3 border border-cham-200/50 text-center">
+                            <span class="text-[10px] text-cham-700 block mb-1">رقم الحساب للتحويل:</span>
+                            <div class="text-base sm:text-lg font-mono font-black text-gray-900 tracking-wider" id="spotlightChamAcc">CHAM-988571912</div>
+                            <button onclick="copyToClipboard('CHAM-988571912', 'تم نسخ رقم حساب شام كاش!')" class="mt-2 text-[11px] text-cham-600 hover:text-cham-800 font-bold flex items-center justify-center gap-1 mx-auto bg-white px-3 py-1 rounded-lg border border-cham-200">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>نسخ رقم الحساب</span>
+                            </button>
+                        </div>
+
+                        <button onclick="openWalletModal()" class="w-full py-2.5 rounded-xl cham-gradient text-white text-xs font-bold shadow hover:opacity-95 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-receipt"></i>
+                            <span>إدخال رقم العملية ورفع الإشعار للشحن</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Products Catalog Section -->
+    <main id="catalogSection" class="max-w-7xl mx-auto px-3 sm:px-6 py-6 sm:py-10">
+        
+        <!-- Controls & Filter summary -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-6 bg-white p-3.5 rounded-2xl border border-pink-100 shadow-2xs">
+            <div class="flex items-center justify-between sm:justify-start gap-3">
+                <span class="text-xs sm:text-sm font-extrabold text-gray-900 flex items-center gap-1.5">
+                    <i class="fa-solid fa-gem text-brand-600"></i>
+                    <span>بضائع متجر المرام</span>
+                </span>
+                <span id="productCountBadge" class="text-[11px] font-bold bg-pink-100 text-brand-800 px-2.5 py-0.5 rounded-full">40+ منتج</span>
+            </div>
+
+            <!-- Sorting Select -->
+            <div class="flex items-center gap-2">
+                <span class="text-xs text-gray-500 whitespace-nowrap">الترتيب:</span>
+                <select id="sortSelect" onchange="renderProducts()" class="w-full sm:w-auto text-xs bg-pink-50/70 border border-pink-200 rounded-xl px-3 py-2 text-gray-700 font-semibold focus:outline-none focus:ring-2 focus:ring-brand-400">
+                    <option value="default">المميز والأحدث</option>
+                    <option value="price-asc">السعر: من الأقل للأعلى</option>
+                    <option value="price-desc">السعر: من الأعلى للأقل</option>
+                    <option value="rating">الأعلى تقييماً ★</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Products Grid (Fully Mobile Responsive: 2 cols on mobile, 3 on tablet, 4 on desktop) -->
+        <div id="productsGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
+            <!-- Dynamically populated via JS with 40+ products -->
+        </div>
+
+        <!-- Empty search fallback -->
+        <div id="noResultsState" class="hidden text-center py-16 bg-white rounded-3xl border border-pink-100 mt-4">
+            <div class="w-16 h-16 rounded-full bg-pink-100 text-brand-600 flex items-center justify-center text-2xl mx-auto mb-3">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h4 class="text-sm sm:text-base font-bold text-gray-800">لم نعثر على أي منتج يطابق بحثكِ!</h4>
+            <p class="text-xs text-gray-500 mt-1">جربي البحث باسم عام مثل "كريم"، "سيروم"، "عطر"، أو اختاري فئة أخرى.</p>
+            <button onclick="resetSearchAndFilter()" class="mt-4 px-4 py-2 bg-brand-600 text-white rounded-xl text-xs font-bold">
+                عرض جميع المنتجات
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-10 pb-24 md:pb-8 border-t-4 border-brand-600 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pb-8 border-b border-gray-800">
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2">
+                        <div class="w-9 h-9 rounded-xl gold-gradient flex items-center justify-center text-white">
+                            <i class="fa-solid fa-crown text-base"></i>
+                        </div>
+                        <span class="text-lg font-bold">متجر المرام للتجميل</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        وجهتكم الأولى لمستحضرات التجميل الأصلية في سوريا. دقة بالمواعيد، دفع آمن بشام كاش، وفواتير معتمدة تحولك مباشرة لواتساب المتجر.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-pink-400 font-bold mb-3 text-sm">تأكيد الطلبات عبر واتساب</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
+                            <a href="https://wa.me/963988571912" target="_blank" class="hover:underline font-mono font-bold text-white">+963988571912</a>
+                        </li>
+                        <li class="text-gray-400">الرد فوري من الساعة 9:00 صباحاً وحتى 11:00 ليلاً</li>
+                        <li class="text-gray-400">توصيل سريع لكافة المحافظات السورية</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-pink-400 font-bold mb-3 text-sm">شحن الرصيد والدفع</h4>
+                    <p class="text-gray-400 leading-relaxed">
+                        يتم شحن المحفظة برقم العملية وإشعار التحويل فقط، لضمان أعلى مستويات الأمان والشفافية لحسابك في شام كاش.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-pink-400 font-bold mb-3 text-sm">ضمان الجودة</h4>
+                    <p class="text-gray-400 leading-relaxed">
+                        جميع مستحضراتنا مختبرة وآمنة 100% مع شروحات واضحة للمكونات وطريقة الاستخدام لكل نوع بشرة.
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-gray-500 text-[11px]">
+                جميع الحقوق محفوظة © 2026 - متجر المرام لمستحضرات التجميل الفاخرة
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================================================== -->
+    <!-- MOBILE STICKY BOTTOM NAVIGATION BAR                  -->
+    <!-- ==================================================== -->
+    <nav class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-pink-200 px-3 py-2 shadow-2xl">
+        <div class="flex items-center justify-around text-center">
+            
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="flex flex-col items-center text-gray-600 hover:text-brand-600">
+                <i class="fa-solid fa-store text-lg"></i>
+                <span class="text-[10px] font-bold mt-0.5">الرئيسية</span>
+            </button>
+
+            <button onclick="document.getElementById('catalogSection').scrollIntoView({behavior: 'smooth'})" class="flex flex-col items-center text-gray-600 hover:text-brand-600">
+                <i class="fa-solid fa-list-check text-lg"></i>
+                <span class="text-[10px] font-bold mt-0.5">التصنيفات</span>
+            </button>
+
+            <button onclick="toggleCartDrawer(true)" class="flex flex-col items-center text-brand-600 relative">
+                <div class="relative">
+                    <i class="fa-solid fa-bag-shopping text-xl"></i>
+                    <span id="mobileCartBadge" class="absolute -top-1.5 -left-2 w-4 h-4 rounded-full bg-brand-600 text-white text-[9px] font-bold flex items-center justify-center">0</span>
+                </div>
+                <span class="text-[10px] font-bold mt-0.5">السلة</span>
+            </button>
+
+            <button onclick="openWalletModal()" class="flex flex-col items-center text-cham-600">
+                <i class="fa-solid fa-wallet text-lg"></i>
+                <span class="text-[10px] font-bold mt-0.5">شام كاش</span>
+            </button>
+
+            <button onclick="openWishlistModal()" class="flex flex-col items-center text-gray-600 hover:text-brand-600 relative">
+                <i class="fa-solid fa-heart text-lg text-rose-500"></i>
+                <span class="text-[10px] font-bold mt-0.5">المفضلة</span>
+            </button>
+
+        </div>
+    </nav>
+
+    <!-- ==================================================== -->
+    <!-- 1. CART SLIDING DRAWER (Full Mobile Optimization)    -->
+    <!-- ==================================================== -->
+    <div id="cartBackdrop" class="fixed inset-0 bg-black/60 z-50 hidden transition-opacity duration-300" onclick="toggleCartDrawer(false)"></div>
+    <div id="cartDrawer" class="fixed top-0 left-0 bottom-0 w-full max-w-md bg-white z-50 shadow-2xl transform -translate-x-full transition-transform duration-300 flex flex-col">
+        
+        <!-- Drawer Header -->
+        <div class="p-4 bg-brand-50 border-b border-pink-100 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-xl bg-brand-600 text-white flex items-center justify-center text-sm shadow-xs">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-gray-900">سلة المشتريات</h3>
+                    <span id="drawerItemsText" class="text-xs text-gray-500">0 منتجات</span>
+                </div>
+            </div>
+            <button onclick="toggleCartDrawer(false)" class="w-8 h-8 rounded-xl bg-white text-gray-500 hover:text-gray-800 border border-pink-200 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Cart Items List Container -->
+        <div id="cartItemsList" class="flex-1 overflow-y-auto p-3 sm:p-4 space-y-2.5">
+            <!-- Populated via JS -->
+        </div>
+
+        <!-- Drawer Footer Summary -->
+        <div class="p-4 bg-pink-50/60 border-t border-pink-100 space-y-3">
+            <div class="space-y-1.5 text-xs text-gray-600">
+                <div class="flex justify-between">
+                    <span>المجموع الفرعي:</span>
+                    <span id="cartSubtotalText" class="font-bold text-gray-900">0 ل.س</span>
+                </div>
+                <div class="flex justify-between">
+                    <span>التوصيل:</span>
+                    <span id="cartDeliveryText" class="font-bold text-gray-900">15,000 ل.س</span>
+                </div>
+                <div class="flex justify-between text-sm font-black text-gray-900 pt-2 border-t border-pink-200">
+                    <span>المبلغ الكلي المطلوب:</span>
+                    <span id="cartGrandTotalText" class="text-brand-700 font-extrabold text-base">0 ل.س</span>
+                </div>
+            </div>
+
+            <button onclick="openCheckoutModal()" id="btnProceedCheckout" class="w-full py-3 rounded-xl luxury-gradient text-white text-xs sm:text-sm font-bold shadow-md shadow-brand-500/25 hover:opacity-95 transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <span>متابعة لتأكيد الفاتورة والانتقال للواتساب</span>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- 2. CHECKOUT & CUSTOMER INFO MODAL                    -->
+    <!-- ==================================================== -->
+    <div id="checkoutModal" class="fixed inset-0 z-50 bg-black/60 hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-4 sm:p-6 shadow-2xl border border-pink-100 my-auto relative text-right animate-fadeIn">
+            <button onclick="closeCheckoutModal()" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-gray-100 text-gray-600 hover:text-gray-900 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="mb-4">
+                <span class="text-xs font-bold text-brand-600">الخطوة الأخيرة للطلب</span>
+                <h3 class="text-base sm:text-lg font-black text-gray-900">معلومات التوصيل وإنشاء الفاتورة</h3>
+                <p class="text-[11px] text-gray-500">سيتم توليد الفاتورة وتحويلكِ تلقائياً للواتساب لتأكيد خروج الطلب فوراً</p>
+            </div>
+
+            <form id="checkoutForm" onsubmit="processOrderAndRedirect(event)" class="space-y-3 text-xs">
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">الاسم الكريم الثلاثي *</label>
+                    <input type="text" id="custName" required placeholder="مثال: ريما أحمد العلي" class="w-full bg-pink-50/50 border border-pink-200 rounded-xl px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-400">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-gray-700 mb-1">رقم الهاتف / الواتساب للتأكيد *</label>
+                        <input type="tel" id="custPhone" required placeholder="مثال: 0994112233" class="w-full bg-pink-50/50 border border-pink-200 rounded-xl px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-400 font-mono">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-gray-700 mb-1">المحافظة / المدينة *</label>
+                        <select id="custCity" required class="w-full bg-pink-50/50 border border-pink-200 rounded-xl px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-400">
+                            <option value="دمشق">دمشق</option>
+                            <option value="ريف دمشق">ريف دمشق</option>
+                            <option value="حلب">حلب</option>
+                            <option value="حمص">حمص</option>
+                            <option value="اللاذقية">اللاذقية</option>
+                            <option value="طرطوس">طرطوس</option>
+                            <option value="حماة">حماة</option>
+                            <option value="السويداء">السويداء</option>
+                            <option value="درعا">درعا</option>
+                            <option value="دير الزور">دير الزور</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">تفاصيل العنوان (الشارع، البناء، معلم مميز) *</label>
+                    <input type="text" id="custAddress" required placeholder="مثال: الشعلان، جانب حديقة السبكي، بناء الزهور طابق 2" class="w-full bg-pink-50/50 border border-pink-200 rounded-xl px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-brand-400">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">طريقة الدفع المفضلة:</label>
+                    <div class="grid grid-cols-2 gap-2">
+                        <label class="flex items-center gap-2 p-2.5 rounded-xl border border-cham-400 bg-cham-50/50 cursor-pointer">
+                            <input type="radio" name="orderPayment" value="شام كاش (Cham Cash)" checked class="text-cham-600">
+                            <span class="font-bold text-cham-800 text-[11px]">محفظة شام كاش</span>
+                        </label>
+                        <label class="flex items-center gap-2 p-2.5 rounded-xl border border-gray-200 bg-white cursor-pointer">
+                            <input type="radio" name="orderPayment" value="الدفع عند الاستلام (COD)" class="text-brand-600">
+                            <span class="font-bold text-gray-800 text-[11px]">عند الاستلام</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="bg-brand-50 p-3 rounded-xl border border-brand-200 flex justify-between items-center">
+                    <span class="font-bold text-gray-700">المبلغ الإجمالي للفاتورة:</span>
+                    <span id="checkoutTotalShow" class="font-black text-brand-700 text-sm sm:text-base font-mono">0 ل.س</span>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl luxury-gradient text-white font-bold text-xs sm:text-sm shadow-md hover:opacity-95 flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>تأكيد الفاتورة والتحويل التلقائي للواتساب فوراً</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- 3. OFFICIAL INVOICE DISPLAY MODAL                    -->
+    <!-- ==================================================== -->
+    <div id="invoiceModal" class="fixed inset-0 z-50 bg-black/70 hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-4 sm:p-6 shadow-2xl border border-pink-100 my-auto relative text-right animate-fadeIn">
+            <button onclick="closeInvoiceModal()" class="no-print absolute top-4 left-4 w-8 h-8 rounded-full bg-gray-100 text-gray-600 hover:text-gray-900 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Printable Paper Content -->
+            <div id="printableInvoice" class="bg-white space-y-3 text-xs">
+                <div class="flex items-center justify-between border-b-2 border-brand-500 pb-3">
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <div class="w-8 h-8 rounded-xl gold-gradient flex items-center justify-center text-white">
+                                <i class="fa-solid fa-crown text-xs"></i>
+                            </div>
+                            <span class="text-base sm:text-lg font-black text-gray-900">متجر المرام لمستحضرات التجميل</span>
+                        </div>
+                        <p class="text-[10px] text-gray-500 mt-0.5">سجل تجاري إلكتروني • دمشق، سوريا • هاتف/واتساب: +963988571912</p>
+                    </div>
+                    <div class="text-left">
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">فاتورة رسمية</span>
+                        <h5 class="text-xs font-mono font-bold text-gray-700 mt-1" id="invNumLabel">INV-2026-0000</h5>
+                        <span class="text-[10px] text-gray-400 block" id="invDateLabel">01/01/2026</span>
+                    </div>
+                </div>
+
+                <div class="bg-pink-50/60 p-3 rounded-xl border border-pink-100 grid grid-cols-2 gap-2 text-[11px]">
+                    <div>
+                        <span class="text-gray-500 block text-[10px]">العميل:</span>
+                        <strong id="invCustNameShow" class="text-gray-900 block font-bold">اسم العميل</strong>
+                        <span id="invCustPhoneShow" class="text-brand-700 block font-mono font-bold">0988571912</span>
+                    </div>
+                    <div>
+                        <span class="text-gray-500 block text-[10px]">عنوان التوصيل:</span>
+                        <strong id="invCustCityShow" class="text-gray-900 block font-bold">دمشق</strong>
+                        <span id="invCustAddressShow" class="text-gray-600 block truncate">العنوان بالتفصيل</span>
+                    </div>
+                </div>
+
+                <!-- Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-right border-collapse text-xs">
+                        <thead>
+                            <tr class="bg-gray-100 text-gray-700 border-b border-gray-200">
+                                <th class="p-2">المستحضر</th>
+                                <th class="p-2 text-center">الكمية</th>
+                                <th class="p-2 text-left">السعر</th>
+                                <th class="p-2 text-left">المجموع</th>
+                            </tr>
+                        </thead>
+                        <tbody id="invItemsTable" class="divide-y divide-gray-100">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="border-t border-gray-200 pt-2 space-y-1 text-xs">
+                    <div class="flex justify-between text-gray-600">
+                        <span>قيمة المنتجات:</span>
+                        <span id="invSubtotalShow" class="font-bold">0 ل.س</span>
+                    </div>
+                    <div class="flex justify-between text-gray-600">
+                        <span>أجور الشحن:</span>
+                        <span id="invShippingShow" class="font-bold">15,000 ل.س</span>
+                    </div>
+                    <div class="flex justify-between text-sm font-black text-gray-900 pt-1.5 border-t border-pink-200">
+                        <span>الإجمالي الكلي للفاتورة:</span>
+                        <span id="invTotalShow" class="text-brand-700 font-extrabold text-base">0 ل.س</span>
+                    </div>
+                    <div class="flex justify-between text-[11px] text-gray-500 pt-1">
+                        <span>طريقة الدفع:</span>
+                        <span id="invPayMethodShow" class="font-bold text-cham-700">شام كاش</span>
+                    </div>
+                </div>
+
+                <div class="bg-emerald-50 p-2.5 rounded-xl border border-emerald-200 text-center text-emerald-800 text-[11px]">
+                    <i class="fa-solid fa-circle-check ml-1"></i>
+                    سيتم فتح محادثة الواتساب فوراً لإرسال بيانات الفاتورة للكابتن وتأكيد الشحن.
+                </div>
+            </div>
+
+            <!-- Modal Action Buttons (WhatsApp Redirect & Print) -->
+            <div class="no-print pt-4 border-t border-gray-100 flex flex-col sm:flex-row gap-2">
+                <button onclick="triggerWhatsAppRedirectNow()" class="flex-1 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-2 shadow-md shadow-emerald-600/30">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>الانتقال إلى واتساب (+963988571912) فوراً</span>
+                </button>
+                <button onclick="window.print()" class="px-4 py-3 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold text-xs flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-print"></i>
+                    <span>طباعة الفاتورة</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- 4. CHAM CASH WALLET & RECEIPT UPLOAD MODAL           -->
+    <!-- ==================================================== -->
+    <div id="walletModal" class="fixed inset-0 z-50 bg-black/60 hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-4 sm:p-6 shadow-2xl border border-pink-100 my-auto relative text-right animate-fadeIn">
+            <button onclick="closeWalletModal()" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-gray-100 text-gray-600 hover:text-gray-900 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <!-- Wallet Header Badge -->
+            <div class="rounded-2xl p-4 sm:p-5 cham-gradient text-white shadow-lg relative overflow-hidden mb-4">
+                <div class="flex items-center justify-between mb-2">
+                    <div class="flex items-center gap-2">
+                        <span class="w-7 h-7 rounded-lg bg-white/20 flex items-center justify-center text-xs">
+                            <i class="fa-solid fa-wallet"></i>
+                        </span>
+                        <span class="text-xs font-bold text-sky-100">محفظة شام كاش - متجر المرام</span>
+                    </div>
+                    <span class="text-[10px] bg-white/20 px-2.5 py-0.5 rounded-full font-bold">دفع إلكتروني سوري</span>
+                </div>
+
+                <div class="space-y-1">
+                    <span class="text-[10px] text-sky-100">رصيدك الحالي في المتجر:</span>
+                    <h2 id="walletBalanceBig" class="text-2xl sm:text-3xl font-black font-mono">0 ل.س</h2>
+                </div>
+            </div>
+
+            <!-- Cham Cash Store Instructions -->
+            <div class="bg-cham-50/70 p-3 sm:p-4 rounded-2xl border border-cham-200 space-y-2 mb-4 text-xs">
+                <div class="flex items-center justify-between">
+                    <span class="font-bold text-cham-800">رقم حساب المتجر الرسمي للتحويل:</span>
+                    <span class="text-[10px] text-emerald-600 font-bold bg-white px-2 py-0.5 rounded-md border border-cham-200">شام كاش نشط</span>
+                </div>
+                
+                <div class="flex items-center justify-between bg-white p-2.5 rounded-xl border border-cham-300">
+                    <div class="font-mono text-sm sm:text-base font-black text-gray-900 tracking-wider">CHAM-988571912</div>
+                    <button onclick="copyToClipboard('CHAM-988571912', 'تم نسخ رقم حساب شام كاش بنجاح!')" class="px-3 py-1 bg-cham-600 hover:bg-cham-700 text-white text-xs font-bold rounded-lg flex items-center gap-1">
+                        <i class="fa-regular fa-copy"></i>
+                        <span>نسخ</span>
+                    </button>
+                </div>
+                
+                <p class="text-[10px] text-gray-500 leading-relaxed">
+                    تعليمات: قومي بتحويل المبلغ عبر تطبيق شام كاش، ثم قومي بتعبئة **رقم العملية** و**رفع صورة إشعار التحويل** أدناه ليتم شحن الرصيد مباشرة.
+                </p>
+            </div>
+
+            <!-- Top-Up Form (Operation Number & Receipt Image ONLY) -->
+            <form id="chamRechargeForm" onsubmit="handleChamRecharge(event)" class="space-y-3 text-xs">
+                
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">المبلغ المحول (بالليرة السورية) *</label>
+                    <input type="number" id="rechargeAmount" min="5000" step="1000" required placeholder="مثال: 150000" class="w-full bg-pink-50/40 border border-pink-200 rounded-xl px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-cham-500">
+                </div>
+
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">رقم عملية التحويل (Ref ID / رقم الإشعار من التطبيق) *</label>
+                    <input type="text" id="rechargeTxnId" required placeholder="مثال: TXN-894129" class="w-full bg-pink-50/40 border border-pink-200 rounded-xl px-3 py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-cham-500 font-mono font-bold uppercase">
+                </div>
+
+                <!-- Receipt Image Upload Requirement -->
+                <div>
+                    <label class="block font-bold text-gray-700 mb-1">صورة إشعار التحويل (سكرين شوت لعملية شام كاش) *</label>
+                    <div class="border-2 border-dashed border-cham-300 rounded-2xl p-3 text-center bg-cham-50/30 hover:bg-cham-50 transition-colors cursor-pointer relative">
+                        <input type="file" id="rechargeReceiptImg" accept="image/*" required onchange="handleReceiptPreview(event)" class="absolute inset-0 opacity-0 cursor-pointer w-full h-full">
+                        
+                        <div id="receiptPlaceholder" class="space-y-1">
+                            <i class="fa-solid fa-cloud-arrow-up text-2xl text-cham-500"></i>
+                            <p class="text-xs font-bold text-gray-700">اضغطي هنا لاختيار صورة الإشعار</p>
+                            <p class="text-[10px] text-gray-400">PNG, JPG, JPEG (صورة واضحة لرسالة التحويل)</p>
+                        </div>
+
+                        <!-- Image Preview -->
+                        <div id="receiptPreviewBox" class="hidden flex items-center justify-center gap-3">
+                            <img id="receiptImgPreview" src="" alt="إشعار التحويل" class="w-16 h-16 object-cover rounded-xl border border-cham-300 shadow-xs">
+                            <div class="text-right">
+                                <span class="text-xs font-bold text-emerald-600 block">✓ تم تحميل صورة الإشعار</span>
+                                <span class="text-[10px] text-gray-500" id="receiptFileName">إشعار.jpg</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-2">
+                    <button type="submit" class="flex-1 py-3 rounded-xl cham-gradient text-white font-bold text-xs shadow-md shadow-cham-600/20 hover:opacity-95 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span>تأكيد وشحن الرصيد في المحفظة</span>
+                    </button>
+                    <button type="button" onclick="sendRechargeToWhatsApp()" class="px-4 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-md">
+                        <i class="fa-brands fa-whatsapp text-sm"></i>
+                        <span>إرسال الإشعار للواتساب</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- 5. PRODUCT DETAILS MODAL                             -->
+    <!-- ==================================================== -->
+    <div id="productModal" class="fixed inset-0 z-50 bg-black/60 hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-pink-100 my-auto relative animate-fadeIn text-right">
+            <button onclick="closeProductModal()" class="absolute top-3 left-3 z-10 w-8 h-8 rounded-full bg-white/90 backdrop-blur text-gray-700 hover:text-gray-900 flex items-center justify-center shadow-md">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="grid grid-cols-1 md:grid-cols-2">
+                <div class="bg-pink-50/50 p-6 flex items-center justify-center relative">
+                    <img id="modalImg" src="" alt="product" class="max-h-64 object-contain rounded-2xl drop-shadow">
+                    <span id="modalCatBadge" class="absolute top-4 right-4 bg-brand-600 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">تصنيف</span>
+                </div>
+
+                <div class="p-5 flex flex-col justify-between space-y-3">
+                    <div>
+                        <span id="modalBrand" class="text-xs font-bold text-gold-600 block">ماركة المرام</span>
+                        <h3 id="modalTitle" class="text-base sm:text-lg font-black text-gray-900 mt-1">اسم المنتج</h3>
+                        
+                        <div class="flex items-center gap-2 mt-1">
+                            <div id="modalStars" class="flex text-amber-400 text-xs"></div>
+                            <span id="modalRatingText" class="text-xs text-gray-500 font-mono">4.9 ★</span>
+                        </div>
+
+                        <div class="mt-3 flex items-baseline gap-2">
+                            <span id="modalPrice" class="text-xl sm:text-2xl font-black text-brand-700 font-mono">0 ل.س</span>
+                            <span id="modalOldPrice" class="text-xs text-gray-400 line-through font-mono"></span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2 border-t border-pink-100 pt-3 text-xs text-gray-600">
+                        <h5 class="font-bold text-gray-800 flex items-center gap-1">
+                            <i class="fa-solid fa-circle-info text-brand-500"></i> شرح ووصف المستحضر:
+                        </h5>
+                        <p id="modalDesc" class="leading-relaxed"></p>
+
+                        <div class="bg-pink-50 p-2.5 rounded-xl space-y-1 text-[11px]">
+                            <div><strong class="text-brand-800">طريقة الاستخدام:</strong> <span id="modalUsage"></span></div>
+                            <div><strong class="text-brand-800">المكونات ونوع البشرة:</strong> <span id="modalIngredients"></span></div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button id="modalAddToCartBtn" class="w-full py-3 rounded-xl luxury-gradient text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            <span>إضافة لسلة المشتريات</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- 6. WISHLIST MODAL                                    -->
+    <!-- ==================================================== -->
+    <div id="wishlistModal" class="fixed inset-0 z-50 bg-black/60 hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-md w-full p-4 sm:p-6 shadow-2xl border border-pink-100 my-auto relative text-right animate-fadeIn">
+            <button onclick="closeWishlistModal()" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-gray-100 text-gray-600 hover:text-gray-900 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-base font-bold text-gray-900 mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-heart text-rose-500"></i> قائمة أمنياتكِ ومفضلاتكِ
+            </h3>
+            <div id="wishlistContainer" class="space-y-2 max-h-80 overflow-y-auto">
+                <!-- Dynamically populated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toastNotification" class="fixed top-5 left-1/2 transform -translate-x-1/2 z-50 bg-gray-900/95 text-white px-4 py-2.5 rounded-2xl shadow-2xl flex items-center gap-2.5 transition-all duration-300 opacity-0 pointer-events-none text-xs font-bold border border-gray-700">
+        <i id="toastIcon" class="fa-solid fa-circle-check text-emerald-400"></i>
+        <span id="toastMsg">تمت العملية بنجاح!</span>
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- JAVASCRIPT: DATA & COMPLETE APPLICATION LOGIC       -->
+    <!-- ==================================================== -->
+    <script>
+        // Official Store WhatsApp Number
+        const STORE_WHATSAPP_NUMBER = "963988571912";
+
+        // ----------------------------------------------------
+        // 42+ COSMETICS PRODUCTS DATA REPOSITORY
+        // ----------------------------------------------------
+        const PRODUCTS = [
+            // 1. Skincare (1-10)
+            {
+                id: 1,
+                name: "سيروم الهيالورونيك والنياسيناميد المركز 5%",
+                brand: "المرام ديرما لابس",
+                category: "skincare",
+                price: 95000,
+                oldPrice: 130000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=80",
+                description: "تركيبة فريدة لترطيب طبقات الجلد العميقة وتقليص المسام الواسعة مع توحيد لون البشرة.",
+                usage: "توضع 3 قطرات صباحاً ومساءً على بشرة ندية قبل المرطب.",
+                ingredients: "حمض هيالورونيك نقي، نياسيناميد، بروفيتامين B5. مناسب لجميع أنواع البشرة."
+            },
+            {
+                id: 2,
+                name: "كريم الكولاجين البحري لشد ونضارة الوجه",
+                brand: "المرام رويال كير",
+                category: "skincare",
+                price: 115000,
+                oldPrice: 155000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80",
+                description: "يعزز مرونة الجلد ويحد من التجاعيد الدقيقة ويمنح مظهراً ممتلئاً ومشرقاً.",
+                usage: "يوزع على الوجه والرقبة بحركات دائرية قبل النوم.",
+                ingredients: "كولاجين بحري متحلل، زبدة الكاريتي، فيتامين E. للبشرة العادية والجافة."
+            },
+            {
+                id: 3,
+                name: "غسول رغوي منقي بأحماض الفواكه AHA و BHA",
+                brand: "المرام ديرما لابس",
+                category: "skincare",
+                price: 70000,
+                oldPrice: 95000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1556228722-d0b9771b12d6?auto=format&fit=crop&w=500&q=80",
+                description: "ينظف الدهون والشوائب من أعماق المسام ويمنع ظهور الرؤوس السوداء دون جفاف.",
+                usage: "يفرك على وجه مبلل لمدة 60 ثانية ثم يشطف بالماء الفاتر.",
+                ingredients: "حمض الساليسيليك، حمض الغليكوليك، خلاصة الشاي الأخضر. للبشرة المختلطة والدهنية."
+            },
+            {
+                id: 4,
+                name: "سيروم فيتامين C النقي 15% مع حمض الفيروليك",
+                brand: "المرام جلو إكسبرت",
+                category: "skincare",
+                price: 110000,
+                oldPrice: 145000,
+                rating: 5.0,
+                image: "https://images.unsplash.com/photo-1608248597359-543885d56b0d?auto=format&fit=crop&w=500&q=80",
+                description: "مضاد أكسدة فائق يفتح التصبغات والبقع الداكنة ويمنح نضارة زجاجية ساحرة.",
+                usage: "يوضع صباحاً متبوعاً بواقي الشمس.",
+                ingredients: "فيتامين C نقي 15%، حمض الفيروليك. للبشرة الباهتة والمتصبغة."
+            },
+            {
+                id: 5,
+                name: "واقي شمس فلود شفاف SPF 50+ غير دهني",
+                brand: "المرام صان بروتيكت",
+                category: "skincare",
+                price: 85000,
+                oldPrice: 105000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=500&q=80",
+                description: "حماية فائقة من أشعة الشمس UVA و UVB بملمس مخملي غير مرئي دون لمعان.",
+                usage: "يُوضع قبل التعرض للشمس بـ 20 دقيقة ويجدد كل ساعتين.",
+                ingredients: "فلاتر معدنية وعضوية، مستخلص السيكا المهدئ. لكل أنواع البشرة."
+            },
+            {
+                id: 6,
+                name: "تونر ماء الورد الدمشقي العضوي وحمض الجليكوليك",
+                brand: "المرام بيور ناتشورال",
+                category: "skincare",
+                price: 60000,
+                oldPrice: 80000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=500&q=80",
+                description: "يوازن درجة حموضة الجلد وينعش البشرة ويضفي توريداً طبيعياً رائعاً.",
+                usage: "يمسح بقطنة لطيفة على الوجه بعد الغسول.",
+                ingredients: "تقطير الورد الدمشقي الأصلي 100% مع البانثينول."
+            },
+            {
+                id: 7,
+                name: "جل الصبار النقي 99% المهدئ للوجه والجسم",
+                brand: "المرام بوتانيكس",
+                category: "skincare",
+                price: 45000,
+                oldPrice: 60000,
+                rating: 4.6,
+                image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=500&q=80",
+                description: "ترطيب خفيف وتهدئة فورية لاحمرار البشرة والتحسس بعد إزالة الشعر.",
+                usage: "يوضع بسخاء على المناطق المتهيجة أو الجافة.",
+                ingredients: "خلاصة الألوفيرا الطبيعية، فيتامين B5."
+            },
+            {
+                id: 8,
+                name: "كريم العين بالريتينول والببتيدات للهالات السوداء",
+                brand: "المرام ديرما لابس",
+                category: "skincare",
+                price: 90000,
+                oldPrice: 125000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=500&q=80",
+                description: "يقلل انتفاخات منطقة محيط العين ويفتح السواد ويشد الخطوط التعبيرية.",
+                usage: "يطبطب بلطف حول عظمة العين بالبنصر ليلاً.",
+                ingredients: "ريتينول مجهري، كافيين، ببتيدات الكولاجين."
+            },
+            {
+                id: 9,
+                name: "ماسك الطين الوردي الأسترالي لتنقية المسام",
+                brand: "المرام سبا كلوب",
+                category: "skincare",
+                price: 65000,
+                oldPrice: 85000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1567928815117-640a233b8a8b?auto=format&fit=crop&w=500&q=80",
+                description: "يمتص الدهون الفائضة ويزيل السموم السطحية ويترك البشرة فائقة النعومة.",
+                usage: "يوضع لمدة 10 دقائق مرة أو مرتين أسبوعياً ثم يغسل.",
+                ingredients: "طين وردي طبيعي، خلاصة زهرة الرمان."
+            },
+            {
+                id: 10,
+                name: "زيت ثمرة الورد العضوي لإصلاح آثار الندبات",
+                brand: "المرام أورغانيك",
+                category: "skincare",
+                price: 75000,
+                oldPrice: 100000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80",
+                description: "زيت معصور على البارد غني بالأوميغا 3 و 6 يجدد خلايا الجلد المتضررة.",
+                usage: "توضع قطرتان في الليل وتدلك بلطف.",
+                ingredients: "زيت بذور الورد النقي 100%."
+            },
+
+            // 2. Makeup & Cosmetics (11-18)
+            {
+                id: 11,
+                name: "باليت ظلال العيون 'روز غولد إليت' 18 لوناً",
+                brand: "المرام بروفيشينال ميك اب",
+                category: "makeup",
+                price: 140000,
+                oldPrice: 180000,
+                rating: 5.0,
+                image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=500&q=80",
+                description: "ألوان مخملية غنية متباينة بين المات الفاخر والشيمر اللامع وثبات يدوم طويلاً.",
+                usage: "تدمج على الجفن العلوي بالفرشاة المرفقة.",
+                ingredients: "أصباغ معدنية مشبعة تدوم 24 ساعة دون تكتل."
+            },
+            {
+                id: 12,
+                name: "أحمر شفاه سائل مات 'فيلفت كوين' أحمر كلاسيكي",
+                brand: "المرام كوزمتكس",
+                category: "makeup",
+                price: 55000,
+                oldPrice: 75000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=500&q=80",
+                description: "تغطية كاملة تدوم حتى 16 ساعة مع زبدة الشيا لحماية الشفاه من الجفاف.",
+                usage: "يحدد محيط الشفاه ثم يملأ باللون بالتساوي.",
+                ingredients: "فيتامين E، زبدة الكاكاو والشيا، لون ثابت مقاوم للماء."
+            },
+            {
+                id: 13,
+                name: "كريم أساس 'لومينوس فلفت' بتغطية حريرية كاملة",
+                brand: "المرام بيوتي",
+                category: "makeup",
+                price: 125000,
+                oldPrice: 160000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=80",
+                description: "يوحد لون البشرة ويخفي العيوب والشوائب بمظهر طبيعي ومشرق طوال اليوم.",
+                usage: "يوزع بالإسفنجة المبللة للحصول على تغطية لا تشوبها شائبة.",
+                ingredients: "خلاصة حمض الهيالورونيك، فلاتر حماية من الأشعة الزرقاء."
+            },
+            {
+                id: 14,
+                name: "ماسكارا تكثيف وتطويل الرموش ثلاثية الأبعاد",
+                brand: "المرام آي لاف",
+                category: "makeup",
+                price: 65000,
+                oldPrice: 85000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=500&q=80",
+                description: "فرشاة سيليكون ترفع وتفرق الرموش وتمنح كثافة دراماتيكية دون تلطخ.",
+                usage: "تمشط الرموش بحركة زجزاجية من الجذور للأطراف.",
+                ingredients: "شمع العسل الطبيعي، كولاجين، صبغة سوداء كربونية."
+            },
+            {
+                id: 15,
+                name: "بلاشر خدود سائل وردي ناعم 'سوفت جلو'",
+                brand: "المرام بيوتي",
+                category: "makeup",
+                price: 50000,
+                oldPrice: 70000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=500&q=80",
+                description: "يمنح الوجنتين توريداً طبيعياً ولمعة صحية يدوم تأثيرها طوال النهار.",
+                usage: "توضع نقطتان على تفاحة الخد وتدمج بأطراف الأصابع.",
+                ingredients: "زيت بذور الجوجوبا، مستخلص التوت البري."
+            },
+            {
+                id: 16,
+                name: "هايلايتر سائل عاكس للضوء بلون الشمبانيا",
+                brand: "المرام بيوتي",
+                category: "makeup",
+                price: 60000,
+                oldPrice: 80000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=500&q=80",
+                description: "إشراقة متلألئة تبرز عظام الخد وجسر الأنف ومدمع العين بإتقان.",
+                usage: "يطبق على النقاط البارزة من الوجه بالفرشاة أو الإصبع.",
+                ingredients: "لؤلؤ طبيعي دقيق عاكس للإضاءة."
+            },
+            {
+                id: 17,
+                name: "بودرة حرة شفافة لتثبيت المكياج 24 ساعة",
+                brand: "المرام برو فيكس",
+                category: "makeup",
+                price: 80000,
+                oldPrice: 105000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1503236823255-94609f598e71?auto=format&fit=crop&w=500&q=80",
+                description: "تتحكم في لمعان البشرة وتثبت كريم الأساس والكونسيلر دون خطوط.",
+                usage: "توزع بالإسفنجة المرفقة بلطف تحت العين والمنطقة T.",
+                ingredients: "سيليكا دقيقة وفائقة النعومة مناسبة للصور والفلاش."
+            },
+            {
+                id: 18,
+                name: "محدد حواجب دقيق مزدوج ضد التلطخ والماء",
+                brand: "المرام آي لاف",
+                category: "makeup",
+                price: 45000,
+                oldPrice: 60000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1583241800698-e8ab01c85b27?auto=format&fit=crop&w=500&q=80",
+                description: "رأس فائق الدقة لرسم شعيرات حقيقية مع فرشاة سبولي لدمج احترافي.",
+                usage: "ارسمي خطوطاً رفيعة في الفراغات ثم مشطي الحاجب للأعلى.",
+                ingredients: "أصباغ مقاومة للعرق والرطوبة تدوم طويلاً."
+            },
+
+            // 3. Haircare (19-26)
+            {
+                id: 19,
+                name: "سيروم زيت الأرغان المغربي الملكي للشعر التالف",
+                brand: "المرام هير سبا",
+                category: "haircare",
+                price: 85000,
+                oldPrice: 115000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1608248597359-543885d56b0d?auto=format&fit=crop&w=500&q=80",
+                description: "يعالج تقصف الأطراف ويحمي الشعر من حرارة السيشوار والحرارة العالية.",
+                usage: "توضع قطرات على أطراف الشعر بعد الحمام.",
+                ingredients: "زيت أرغان نقي 100% مع الأوميغا 9 وفيتامين E."
+            },
+            {
+                id: 20,
+                name: "ماسك الكيراتين والبروتين البرازيلي المعالج",
+                brand: "المرام هير بروفيشنال",
+                category: "haircare",
+                price: 98000,
+                oldPrice: 135000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=500&q=80",
+                description: "ترميم عميق للشعر المصبوغ والمتضرر، يمنح نعومة ولمعاناً كالحرير.",
+                usage: "يوضع بعد الشامبو لـ 10 دقائق ثم يشطف بالماء فقط.",
+                ingredients: "بروتين الكيراتين المتحلل، كولاجين نباتي، زيت المونوي."
+            },
+            {
+                id: 21,
+                name: "شامبو خالي من السلفات والبارابين بالكيراتين",
+                brand: "المرام هير سبا",
+                category: "haircare",
+                price: 60000,
+                oldPrice: 80000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=500&q=80",
+                description: "ينظف الفروة بلطف دون تجريد الزيوت الطبيعية ويحافظ على البروتين والصبغة.",
+                usage: "يُدلك على الفروة المبللة ثم يشطف جيداً.",
+                ingredients: "مستخلصات نباتية خالية من الأملاح الضارة والسلفات."
+            },
+            {
+                id: 22,
+                name: "بلسم مغذي بزيت الأفوكادو وزبدة الشيا",
+                brand: "المرام هير سبا",
+                category: "haircare",
+                price: 55000,
+                oldPrice: 75000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=500&q=80",
+                description: "تسهيل فك تشابك الشعر وترطيب الخصلات الجافة والمجعدة.",
+                usage: "يوضع على الخصلات من المنتصف للأطراف لدقيقتين ثم يشطف.",
+                ingredients: "زيت الأفوكادو البكر، زبدة الشيا الأفريقية."
+            },
+            {
+                id: 23,
+                name: "زيت إكليل الجبل المركز والمقطر لإنبات الشعر",
+                brand: "المرام أورغانيكس",
+                category: "haircare",
+                price: 70000,
+                oldPrice: 95000,
+                rating: 5.0,
+                image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80",
+                description: "يحفز بصيلات الشعر ويقلل التساقط ويساعد على إنبات بيبي هير كثيف.",
+                usage: "تدلك به الفروة مرتين أسبوعياً قبل الحمام بساعتين.",
+                ingredients: "خلاصة إكليل الجبل (الروزماري)، زيت النعناع الفلفلي والبيوتين."
+            },
+            {
+                id: 24,
+                name: "رذاذ معطر الشعر 'بينك جاردينيا' بزهور الكرز",
+                brand: "المرام رويال بيرفيومز",
+                category: "haircare",
+                price: 90000,
+                oldPrice: 120000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=500&q=80",
+                description: "عطر مخصص للشعر خالي من الكحول يمنح رائحة فواحة ولمعة براقة.",
+                usage: "يرش على أطراف الشعر أو على الفرشاة.",
+                ingredients: "مستخلص زهور الكرز والياسمين مع فيتامين B5."
+            },
+            {
+                id: 25,
+                name: "مقشر فروة الرأس بملح البحر الوردي والنعناع",
+                brand: "المرام ديتوكس كير",
+                category: "haircare",
+                price: 65000,
+                oldPrice: 85000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80",
+                description: "يزيل تراكمات الدهون والقشرة ويمنح شعوراً منعشاً ومحفزاً لنمو الشعر.",
+                usage: "يفرك بلطف على الفروة مرة أسبوعياً قبل الشامبو.",
+                ingredients: "ملح الهيمالايا النقي، زيت شجرة الشاي الأسترالي."
+            },
+            {
+                id: 26,
+                name: "كريم ليف إن مرطب ومحدد لتموجات الكيرلي",
+                brand: "المرام كيرلي لوف",
+                category: "haircare",
+                price: 60000,
+                oldPrice: 80000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=500&q=80",
+                description: "يحدد خصلات الكيرلي بدون خشونة أو تطاير ويثبتها لأيام.",
+                usage: "يوضع على شعر مبلل ويشكل بحركة السكرنش.",
+                ingredients: "زيت بذور الكتان، الصبار، زبدة المانجو."
+            },
+
+            // 4. Luxury Perfumes (27-34)
+            {
+                id: 27,
+                name: "عطر 'سلطانة المرام' نيش بزهور الأوركيد والعود الملكي",
+                brand: "عطور المرام النيش",
+                category: "perfumes",
+                price: 240000,
+                oldPrice: 310000,
+                rating: 5.0,
+                image: "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=500&q=80",
+                description: "قمة الفخامة الشرقية بلمسات فرنسية فاخرة تدوم أكثر من 48 ساعة.",
+                usage: "يرش على أماكن النبض: المعصم، الرقبة، وخلف الأذن.",
+                ingredients: "أوركيد أسود، فانيليا مدغشقر، خشب الصندل، عنبر متبل."
+            },
+            {
+                id: 28,
+                name: "عطر 'روز دمشقي أوبسولوت' النقي الأصلي",
+                brand: "عطور المرام النيش",
+                category: "perfumes",
+                price: 195000,
+                oldPrice: 260000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=500&q=80",
+                description: "أريج الوردة الشامية العريقة مع لمسات الباودر والمسك الأبيض الصافي.",
+                usage: "مثالي للمناسبات الصباحية واليومية الراقية.",
+                ingredients: "خلاصة الورد الجوري، براعم البرتقال، مسك أبيض نقي."
+            },
+            {
+                id: 29,
+                name: "عطر 'فانيليا بوربون وكاراميل' الساحر",
+                brand: "عطور المرام النيش",
+                category: "perfumes",
+                price: 180000,
+                oldPrice: 230000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=500&q=80",
+                description: "رائحة دافئة وجذابة تعبق بحلاوة الفانيليا والكراميل الدافئ واللوز.",
+                usage: "عطر شتوي ومسائي يأسر الحواس بثباته الفائق.",
+                ingredients: "فانيليا بوربون مدغشقر، كراميل مكرمل، زهر اللوز."
+            },
+            {
+                id: 30,
+                name: "مسك الطهارة والبودرة الفاخر للأناقة اليومية",
+                brand: "المرام أويل بارفان",
+                category: "perfumes",
+                price: 65000,
+                oldPrice: 90000,
+                rating: 5.0,
+                image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=500&q=80",
+                description: "نظافة وانتعاش نقي يدوم طويلاً، قوام زيتي مركز خالي من الكحول.",
+                usage: "توضع قطرة صغيرة على مناطق النبض بعد الاستحمام مباشرة.",
+                ingredients: "مسك أبيض بيور، بودرة أطفال، زنبق الوادي."
+            },
+            {
+                id: 31,
+                name: "عطر 'أميرالد نايت' بالباتشولي والبرغموت الإيطالي",
+                brand: "عطور المرام النيش",
+                category: "perfumes",
+                price: 210000,
+                oldPrice: 280000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=500&q=80",
+                description: "مزيج منعش من الحمضيات الإيطالية مع عمق الباتشولي وخشب الأرز.",
+                usage: "عطر للجنسين للمناسبات الهامة وحفلات السهرة.",
+                ingredients: "برغموت، ياسمين هندي، باتشولي، خشب الأرز."
+            },
+            {
+                id: 32,
+                name: "معطر الجسم المنعش 'مس غاردينيا' مع حبيبات اللمعان",
+                brand: "المرام بودي ميست",
+                category: "perfumes",
+                price: 60000,
+                oldPrice: 85000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1616949755610-8c9bbc08f138?auto=format&fit=crop&w=500&q=80",
+                description: "رذاذ منعش برائحة الغاردينيا والتوت مع ذرات شيمر تمنح الجسم توهجاً خفيفاً.",
+                usage: "يرش على كامل الجسم بعد الاستحمام.",
+                ingredients: "غليسيرين مرطب، شيمر ناعم، زيوت عطرية فرنسية."
+            },
+            {
+                id: 33,
+                name: "عطر 'عنبر رويال' الملوكي المخلط",
+                brand: "عطور المرام النيش",
+                category: "perfumes",
+                price: 225000,
+                oldPrice: 300000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=500&q=80",
+                description: "عنبر رمادي عتيق مع نفحات التوابل العطرية الدافئة والجلد الناعم.",
+                usage: "عطر فخم ومميز لأصحاب الذوق الكلاسيكي الرفيع.",
+                ingredients: "عنبر أصيل، زعفران إيراني، حب الهال، صندل."
+            },
+            {
+                id: 34,
+                name: "زيت عطري للشعر والجسم باللافندر الفرنسي المهدئ",
+                brand: "المرام سبا كلوب",
+                category: "perfumes",
+                price: 70000,
+                oldPrice: 95000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80",
+                description: "رائحة الاسترخاء التام تساعد على تهدئة الأعصاب وترطيب الجسم والشعر.",
+                usage: "يُدلك به الجسم والكتف قبل النوم للاسترخاء.",
+                ingredients: "زيت اللافندر البروفنسي الطبيعي، زيت اللوز الحلو."
+            },
+
+            // 5. Bodycare (35-38)
+            {
+                id: 35,
+                name: "مقشر السكر وزبدة الكاكاو لتنعيم وتوحيد الجسم",
+                brand: "المرام بودي سبا",
+                category: "bodycare",
+                price: 65000,
+                oldPrice: 90000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1567928815117-640a233b8a8b?auto=format&fit=crop&w=500&q=80",
+                description: "يزيل خلايا الجلد الميتة ويترك الجسم ناعماً كالحرير برائحة الفانيليا.",
+                usage: "يدلك بحركات دائرية على بشرة مبللة أثناء الاستحمام ثم يشطف.",
+                ingredients: "حبيبات السكر البني، زبدة الكاكاو العضوية، زيت جوز الهند."
+            },
+            {
+                id: 36,
+                name: "لوشن الجسم الفائق بالهيالورونيك وفيتامين C",
+                brand: "المرام بودي سبا",
+                category: "bodycare",
+                price: 75000,
+                oldPrice: 100000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=500&q=80",
+                description: "ترطيب عميق وسريع الامتصاص يمنح الجلد ليونة ونضارة غير مسبوقة.",
+                usage: "يوضع يومياً على كامل الجسم بعد التجفيف مباشرة.",
+                ingredients: "حمض الهيالورونيك، فيتامين C، جلسرين نباتي."
+            },
+            {
+                id: 37,
+                name: "كريم ترميم وتنعيم اليدين والأظافر بزيت الأرغان",
+                brand: "المرام ديرما لابس",
+                category: "bodycare",
+                price: 40000,
+                oldPrice: 55000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80",
+                description: "يحمي اليدين من الجفاف وتشقق الجلد حول الأظافر مع امتصاص سريع.",
+                usage: "يوضع عدة مرات يومياً خاصة بعد غسيل اليدين.",
+                ingredients: "زيت الأرغان، زبدة الشيا، شمع العسل."
+            },
+            {
+                id: 38,
+                name: "زبدة الشيا المخفوقة بالكراميل واللوز للجسم الجاف",
+                brand: "المرام بودي سبا",
+                category: "bodycare",
+                price: 80000,
+                oldPrice: 110000,
+                rating: 5.0,
+                image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=500&q=80",
+                description: "قوام كريمي غني يذوب على البشرة ويقضي على الخشونة والتشققات تماماً.",
+                usage: "تدلك على الكوعين والركب والمناطق شديدة الجفاف.",
+                ingredients: "زبدة شيا نقية 100% غير مكررة مع زيت الجوجوبا."
+            },
+
+            // 6. Beauty Tools & Devices (39-42)
+            {
+                id: 39,
+                name: "جهاز تنظيف الوجه بالسيليكون والموجات فوق الصوتية",
+                brand: "المرام تيك بيوتي",
+                category: "tools",
+                price: 135000,
+                oldPrice: 190000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=500&q=80",
+                description: "ينظف 99% من الأوساخ والدهون وبقايا المكياج بنبضات صوتية ناعمة وقابل للشحن.",
+                usage: "يستخدم مع غسولكِ المفضل لمدة دقيقة واحدة يومياً.",
+                ingredients: "سيليكون طبي مضاد للبكتيريا، بطارية قابلة لإعادة الشحن عبر USB."
+            },
+            {
+                id: 40,
+                name: "أداة رولر حجر اليشم الأصلي وغوا شا لتدليك وشد الوجه",
+                brand: "المرام بيوتي توولز",
+                category: "tools",
+                price: 60000,
+                oldPrice: 85000,
+                rating: 4.8,
+                image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=500&q=80",
+                description: "يقلل انتفاخ الوجه ويحفز التصريف اللمفاوي ويسرع امتصاص السيرومات.",
+                usage: "يمرر بلطف من منتصف الوجه للأعلى والخارج.",
+                ingredients: "حجر يشم طبيعي 100% بارد على البشرة."
+            },
+            {
+                id: 41,
+                name: "مجموعة فرش المكياج الاحترافية 'ماربل إيديشن' 12 قطعة",
+                brand: "المرام برو براشز",
+                category: "tools",
+                price: 110000,
+                oldPrice: 150000,
+                rating: 4.9,
+                image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=500&q=80",
+                description: "شعيرات صناعية فائقة النعومة للدمج والكونتور والظلال والبودرة.",
+                usage: "استخدمي كل فرشاة مخصصة لوضع مستحضرات البودرة والسائل بدقة.",
+                ingredients: "ألياف نباتية خالية من القسوة، مقبض رخامي أنيق ومتين."
+            },
+            {
+                id: 42,
+                name: "أداة ديرما رولر التيتانيوم 0.5mm لتحفيز الكولاجين",
+                brand: "المرام ديرما لابس",
+                category: "tools",
+                price: 55000,
+                oldPrice: 75000,
+                rating: 4.7,
+                image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=500&q=80",
+                description: "540 إبرة دقيقة من التيتانيوم تساعد على تجديد خلايا البشرة وتحفيز النضارة.",
+                usage: "تُعقم بالكحول الطبي وتمرر على البشرة مرة كل أسبوعين مع سيروم الهيالورونيك.",
+                ingredients: "إبر تيتانيوم جراحية معقمة ومقاومة للصدأ."
+            }
+        ];
+
+        // ----------------------------------------------------
+        // STATE STORAGE & VARIABLES
+        // ----------------------------------------------------
+        let cart = JSON.parse(localStorage.getItem('almaram_v2_cart')) || [];
+        let wishlist = JSON.parse(localStorage.getItem('almaram_v2_wishlist')) || [];
+        let walletBalance = parseFloat(localStorage.getItem('almaram_v2_wallet')) || 0;
+        let currentCategory = 'all';
+        let currentSearch = '';
+        let lastGeneratedInvoice = null;
+        let uploadedReceiptBase64 = null;
+
+        // Init
+        window.onload = function() {
+            renderProducts();
+            updateCartBadgesAndSummary();
+            updateWalletBalanceUI();
+            updateWishlistUI();
+        };
+
+        function formatCurrency(num) {
+            return Number(num).toLocaleString('ar-SY') + ' ل.س';
+        }
+
+        // ----------------------------------------------------
+        // PRODUCT CATALOG RENDERING
+        // ----------------------------------------------------
+        function renderProducts() {
+            const container = document.getElementById('productsGrid');
+            const noRes = document.getElementById('noResultsState');
+            const sortMode = document.getElementById('sortSelect').value;
+
+            let filtered = PRODUCTS.filter(p => {
+                const matchCat = (currentCategory === 'all') || (p.category === currentCategory);
+                const query = currentSearch.toLowerCase();
+                const matchSearch = (query === '') || 
+                    p.name.toLowerCase().includes(query) ||
+                    p.description.toLowerCase().includes(query) ||
+                    p.brand.toLowerCase().includes(query);
+                return matchCat && matchSearch;
+            });
+
+            if (sortMode === 'price-asc') {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortMode === 'price-desc') {
+                filtered.sort((a, b) => b.price - a.price);
+            } else if (sortMode === 'rating') {
+                filtered.sort((a, b) => b.rating - a.rating);
+            }
+
+            document.getElementById('productCountBadge').innerText = `${filtered.length} مستحضر`;
+
+            if (filtered.length === 0) {
+                container.innerHTML = '';
+                noRes.classList.remove('hidden');
+                return;
+            } else {
+                noRes.classList.add('hidden');
+            }
+
+            container.innerHTML = filtered.map(item => {
+                const isFav = wishlist.includes(item.id);
+                return `
+                <div class="bg-white rounded-2xl sm:rounded-3xl overflow-hidden border border-pink-100 shadow-2xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between group">
+                    <div class="relative bg-pink-50/40 p-2 sm:p-3 overflow-hidden">
+                        <button onclick="toggleWishlist(${item.id})" class="absolute top-2 left-2 z-10 w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-white/90 backdrop-blur text-xs flex items-center justify-center shadow-xs transition-colors ${isFav ? 'text-rose-600' : 'text-gray-400 hover:text-rose-500'}">
+                            <i class="${isFav ? 'fa-solid' : 'fa-regular'} fa-heart"></i>
+                        </button>
+                        
+                        <div class="w-full h-36 sm:h-48 overflow-hidden rounded-xl sm:rounded-2xl bg-white flex items-center justify-center cursor-pointer" onclick="openProductModal(${item.id})">
+                            <img src="${item.image}" alt="${item.name}" loading="lazy" class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        </div>
+
+                        <button onclick="openProductModal(${item.id})" class="absolute bottom-3 right-1/2 transform translate-x-1/2 bg-white/90 text-brand-700 text-[10px] sm:text-xs font-bold py-1 px-3 rounded-lg shadow opacity-0 group-hover:opacity-100 transition-opacity hidden sm:flex items-center gap-1">
+                            <i class="fa-solid fa-eye"></i> شرح المستحضر
+                        </button>
+                    </div>
+
+                    <div class="p-3 sm:p-4 flex-1 flex flex-col justify-between space-y-2">
+                        <div>
+                            <span class="text-[10px] font-bold text-gray-400 block">${item.brand}</span>
+                            <h4 onclick="openProductModal(${item.id})" class="text-xs sm:text-sm font-bold text-gray-900 leading-snug line-clamp-2 hover:text-brand-600 cursor-pointer">
+                                ${item.name}
+                            </h4>
+                            <div class="flex items-center gap-1 mt-1 text-[10px] text-amber-500 font-bold">
+                                <i class="fa-solid fa-star"></i>
+                                <span>${item.rating}</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-2 border-t border-pink-50 flex items-center justify-between gap-1">
+                            <div>
+                                <span class="text-xs sm:text-sm font-extrabold text-brand-700 font-mono">${formatCurrency(item.price)}</span>
+                                ${item.oldPrice ? `<span class="text-[9px] sm:text-[10px] text-gray-400 line-through block font-mono">${formatCurrency(item.oldPrice)}</span>` : ''}
+                            </div>
+                            <button onclick="addToCart(${item.id})" class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-pink-100 hover:bg-brand-600 text-brand-700 hover:text-white flex items-center justify-center transition-all shadow-2xs" title="إضافة للسلة">
+                                <i class="fa-solid fa-cart-plus text-xs sm:text-sm"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                `;
+            }).join('');
+        }
+
+        function filterCategory(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.cat-pill').forEach(btn => {
+                if (btn.getAttribute('data-cat') === cat) {
+                    btn.classList.add('bg-brand-600', 'text-white', 'active');
+                    btn.classList.remove('bg-gray-100', 'text-gray-700');
+                } else {
+                    btn.classList.remove('bg-brand-600', 'text-white', 'active');
+                    btn.classList.add('bg-gray-100', 'text-gray-700');
+                }
+            });
+            renderProducts();
+        }
+
+        function handleSearch(val) {
+            currentSearch = val.trim();
+            // Sync desktop and mobile search inputs
+            const dInput = document.getElementById('desktopSearchInput');
+            const mInput = document.getElementById('mobileSearchInput');
+            if (dInput && dInput.value !== val) dInput.value = val;
+            if (mInput && mInput.value !== val) mInput.value = val;
+            renderProducts();
+        }
+
+        function resetSearchAndFilter() {
+            currentSearch = '';
+            const dInput = document.getElementById('desktopSearchInput');
+            const mInput = document.getElementById('mobileSearchInput');
+            if (dInput) dInput.value = '';
+            if (mInput) mInput.value = '';
+            filterCategory('all');
+        }
+
+        // ----------------------------------------------------
+        // CART FUNCTIONALITY
+        // ----------------------------------------------------
+        function addToCart(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(i => i.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    image: product.image,
+                    qty: 1
+                });
+            }
+
+            saveCart();
+            showToast(`أضيفت "${product.name.substring(0, 24)}..." إلى السلة!`, 'success');
+        }
+
+        function saveCart() {
+            localStorage.setItem('almaram_v2_cart', JSON.stringify(cart));
+            updateCartBadgesAndSummary();
+        }
+
+        function toggleCartDrawer(open) {
+            const drawer = document.getElementById('cartDrawer');
+            const backdrop = document.getElementById('cartBackdrop');
+            if (open) {
+                drawer.classList.remove('-translate-x-full');
+                backdrop.classList.remove('hidden');
+            } else {
+                drawer.classList.add('-translate-x-full');
+                backdrop.classList.add('hidden');
+            }
+        }
+
+        function updateCartQty(id, change) {
+            const item = cart.find(i => i.id === id);
+            if (item) {
+                item.qty += change;
+                if (item.qty <= 0) {
+                    cart = cart.filter(i => i.id !== id);
+                }
+                saveCart();
+            }
+        }
+
+        function removeCartItem(id) {
+            cart = cart.filter(i => i.id !== id);
+            saveCart();
+            showToast('تم حذف المستحضر من السلة', 'info');
+        }
+
+        function updateCartBadgesAndSummary() {
+            const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+            const subtotal = cart.reduce((sum, i) => sum + (i.price * i.qty), 0);
+            const deliveryFee = (subtotal === 0 || subtotal >= 250000) ? 0 : 15000;
+            const grandTotal = subtotal + deliveryFee;
+
+            // Badges
+            document.getElementById('headerCartBadge').innerText = totalQty;
+            document.getElementById('mobileCartBadge').innerText = totalQty;
+            document.getElementById('drawerItemsText').innerText = `${totalQty} مستحضرات`;
+
+            // Summary Texts
+            document.getElementById('cartSubtotalText').innerText = formatCurrency(subtotal);
+            document.getElementById('cartDeliveryText').innerText = deliveryFee === 0 ? (subtotal === 0 ? '0 ل.س' : 'مجاني') : formatCurrency(deliveryFee);
+            document.getElementById('cartGrandTotalText').innerText = formatCurrency(grandTotal);
+
+            const checkoutBtn = document.getElementById('btnProceedCheckout');
+            if (checkoutBtn) {
+                checkoutBtn.disabled = cart.length === 0;
+                checkoutBtn.classList.toggle('opacity-50', cart.length === 0);
+            }
+
+            // List in drawer
+            const listEl = document.getElementById('cartItemsList');
+            if (cart.length === 0) {
+                listEl.innerHTML = `
+                    <div class="text-center py-12 text-gray-400">
+                        <i class="fa-solid fa-basket-shopping text-4xl mb-2 text-pink-200"></i>
+                        <p class="text-xs">سلتك فارغة حالياً</p>
+                        <button onclick="toggleCartDrawer(false)" class="mt-3 px-4 py-1.5 rounded-xl bg-brand-600 text-white text-xs font-bold">تسوقي الآن</button>
+                    </div>
+                `;
+            } else {
+                listEl.innerHTML = cart.map(i => `
+                    <div class="flex items-center justify-between p-2 rounded-2xl bg-pink-50/50 border border-pink-100 gap-2 text-xs">
+                        <img src="${i.image}" alt="${i.name}" class="w-12 h-12 object-cover rounded-xl bg-white border border-pink-100 shrink-0">
+                        <div class="flex-1 text-right min-w-0">
+                            <h5 class="font-bold text-gray-900 truncate">${i.name}</h5>
+                            <span class="font-mono font-bold text-brand-700">${formatCurrency(i.price)}</span>
+                        </div>
+                        <div class="flex items-center gap-1 bg-white px-1.5 py-0.5 rounded-lg border border-pink-200">
+                            <button onclick="updateCartQty(${i.id}, -1)" class="w-5 h-5 font-bold text-gray-600 hover:text-brand-600">-</button>
+                            <span class="font-mono font-bold px-1">${i.qty}</span>
+                            <button onclick="updateCartQty(${i.id}, 1)" class="w-5 h-5 font-bold text-gray-600 hover:text-brand-600">+</button>
+                        </div>
+                        <button onclick="removeCartItem(${i.id})" class="text-gray-400 hover:text-rose-500 p-1">
+                            <i class="fa-solid fa-trash-can text-xs"></i>
+                        </button>
+                    </div>
+                `).join('');
+            }
+        }
+
+        // ----------------------------------------------------
+        // CHECKOUT & INVOICE GENERATOR + DIRECT WHATSAPP REDIRECT
+        // ----------------------------------------------------
+        function openCheckoutModal() {
+            if (cart.length === 0) {
+                showToast('سلتك فارغة!', 'error');
+                return;
+            }
+            toggleCartDrawer(false);
+
+            const subtotal = cart.reduce((sum, i) => sum + (i.price * i.qty), 0);
+            const deliveryFee = (subtotal >= 250000) ? 0 : 15000;
+            const grandTotal = subtotal + deliveryFee;
+
+            document.getElementById('checkoutTotalShow').innerText = formatCurrency(grandTotal);
+
+            const modal = document.getElementById('checkoutModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCheckoutModal() {
+            const modal = document.getElementById('checkoutModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function processOrderAndRedirect(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const city = document.getElementById('custCity').value;
+            const address = document.getElementById('custAddress').value.trim();
+            const paymentMethod = document.querySelector('input[name="orderPayment"]:checked').value;
+
+            const subtotal = cart.reduce((sum, i) => sum + (i.price * i.qty), 0);
+            const deliveryFee = (subtotal >= 250000) ? 0 : 15000;
+            const grandTotal = subtotal + deliveryFee;
+
+            // If Cham Cash chosen, verify balance
+            if (paymentMethod.includes('شام كاش')) {
+                if (walletBalance < grandTotal) {
+                    showToast('رصيدك في شام كاش أقل من المبلغ المطلوب. يرجى شحن المحفظة أولاً أو اختيار الدفع عند الاستلام.', 'error');
+                    openWalletModal();
+                    return;
+                }
+                walletBalance -= grandTotal;
+                saveWallet();
+            }
+
+            const invId = 'INV-' + new Date().getFullYear() + '-' + Math.floor(100000 + Math.random() * 900000);
+            const invDate = new Date().toLocaleDateString('ar-SY', { year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+            lastGeneratedInvoice = {
+                id: invId,
+                date: invDate,
+                customer: { name, phone, city, address },
+                items: [...cart],
+                subtotal,
+                deliveryFee,
+                total: grandTotal,
+                paymentMethod
+            };
+
+            // Display invoice in UI modal
+            renderInvoiceModal(lastGeneratedInvoice);
+
+            // Empty cart
+            cart = [];
+            saveCart();
+
+            closeCheckoutModal();
+
+            // AUTOMATIC AND IMMEDIATE REDIRECTION TO WHATSAPP
+            showToast('تم إنشاء الفاتورة! جاري تحويلكِ تلقائياً للواتساب...', 'success');
+            setTimeout(() => {
+                triggerWhatsAppRedirectNow();
+            }, 800);
+        }
+
+        function renderInvoiceModal(inv) {
+            document.getElementById('invNumLabel').innerText = inv.id;
+            document.getElementById('invDateLabel').innerText = inv.date;
+            document.getElementById('invCustNameShow').innerText = inv.customer.name;
+            document.getElementById('invCustPhoneShow').innerText = inv.customer.phone;
+            document.getElementById('invCustCityShow').innerText = inv.customer.city;
+            document.getElementById('invCustAddressShow').innerText = inv.customer.address;
+
+            document.getElementById('invItemsTable').innerHTML = inv.items.map(item => `
+                <tr>
+                    <td class="p-2 font-bold text-gray-800">${item.name}</td>
+                    <td class="p-2 text-center font-mono">${item.qty}</td>
+                    <td class="p-2 text-left font-mono">${formatCurrency(item.price)}</td>
+                    <td class="p-2 text-left font-mono font-bold text-brand-700">${formatCurrency(item.price * item.qty)}</td>
+                </tr>
+            `).join('');
+
+            document.getElementById('invSubtotalShow').innerText = formatCurrency(inv.subtotal);
+            document.getElementById('invShippingShow').innerText = inv.deliveryFee === 0 ? 'مجاني' : formatCurrency(inv.deliveryFee);
+            document.getElementById('invTotalShow').innerText = formatCurrency(inv.total);
+            document.getElementById('invPayMethodShow').innerText = inv.paymentMethod;
+
+            const modal = document.getElementById('invoiceModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeInvoiceModal() {
+            const modal = document.getElementById('invoiceModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // REDIRECT TO WHATSAPP +963988571912 WITH FORMATTED INVOICE
+        function triggerWhatsAppRedirectNow() {
+            if (!lastGeneratedInvoice) return;
+
+            const inv = lastGeneratedInvoice;
+            let itemsDetails = "";
+            inv.items.forEach((item, index) => {
+                itemsDetails += `%0A${index + 1}. *${item.name}* (الكمية: ${item.qty}) - السعر: ${item.price.toLocaleString('ar-SY')} ل.س`;
+            });
+
+            const textMessage = 
+                `*طلب جديد من متجر المرام لمستحضرات التجميل*%0A` +
+                `==============================%0A` +
+                `🧾 *رقم الفاتورة:* ${inv.id}%0A` +
+                `📅 *التاريخ:* ${inv.date}%0A` +
+                `👤 *اسم العميل:* ${inv.customer.name}%0A` +
+                `📱 *رقم الهاتف:* ${inv.customer.phone}%0A` +
+                `📍 *المدينة والعنوان:* ${inv.customer.city} - ${inv.customer.address}%0A` +
+                `💳 *طريقة الدفع:* ${inv.paymentMethod}%0A` +
+                `==============================%0A` +
+                `🛍️ *قائمة المستحضرات المطلوبة:*${itemsDetails}%0A` +
+                `==============================%0A` +
+                `💵 *قيمة المنتجات:* ${inv.subtotal.toLocaleString('ar-SY')} ل.س%0A` +
+                `🚚 *أجور التوصيل:* ${inv.deliveryFee === 0 ? 'مجاني' : inv.deliveryFee.toLocaleString('ar-SY') + ' ل.س'}%0A` +
+                `✨ *الإجمالي الكلي النهائي:* *${inv.total.toLocaleString('ar-SY')} ل.س*%0A` +
+                `==============================%0A` +
+                `يرجى تأكيد استلام الطلب وتجهيز الشحنة مع المندوب. شكراً لكم! 🌸`;
+
+            const fullUrl = `https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${textMessage}`;
+            window.open(fullUrl, '_blank');
+        }
+
+        // ----------------------------------------------------
+        // CHAM CASH WALLET & RECEIPT UPLOAD
+        // ----------------------------------------------------
+        function openWalletModal() {
+            updateWalletBalanceUI();
+            const modal = document.getElementById('walletModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeWalletModal() {
+            const modal = document.getElementById('walletModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveWallet() {
+            localStorage.setItem('almaram_v2_wallet', walletBalance.toString());
+            updateWalletBalanceUI();
+        }
+
+        function updateWalletBalanceUI() {
+            const formatted = formatCurrency(walletBalance);
+            document.getElementById('headerWalletBalance').innerText = formatted;
+            document.getElementById('walletBalanceBig').innerText = formatted;
+        }
+
+        function handleReceiptPreview(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+                uploadedReceiptBase64 = evt.target.result;
+                document.getElementById('receiptImgPreview').src = uploadedReceiptBase64;
+                document.getElementById('receiptFileName').innerText = file.name;
+                document.getElementById('receiptPlaceholder').classList.add('hidden');
+                document.getElementById('receiptPreviewBox').classList.remove('hidden');
+                showToast('تم تحميل صورة الإشعار بنجاح!', 'success');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handleChamRecharge(e) {
+            e.preventDefault();
+
+            const amount = parseFloat(document.getElementById('rechargeAmount').value);
+            const txnId = document.getElementById('rechargeTxnId').value.trim();
+
+            if (!txnId) {
+                showToast('يرجى إدخال رقم العملية من تطبيق شام كاش', 'error');
+                return;
+            }
+
+            if (!uploadedReceiptBase64) {
+                showToast('يرجى رفع صورة إشعار التحويل لتأكيد الشحن', 'error');
+                return;
+            }
+
+            // Immediately Credit Balance to Customer Wallet
+            walletBalance += amount;
+            saveWallet();
+
+            showToast(`تم قيد وشحن ${formatCurrency(amount)} في محفظتك بنجاح برقم عملية: ${txnId}!`, 'success');
+            
+            // Offer instant WhatsApp notification for verification
+            setTimeout(() => {
+                sendRechargeToWhatsApp();
+            }, 600);
+
+            document.getElementById('chamRechargeForm').reset();
+            document.getElementById('receiptPlaceholder').classList.remove('hidden');
+            document.getElementById('receiptPreviewBox').classList.add('hidden');
+            uploadedReceiptBase64 = null;
+            closeWalletModal();
+        }
+
+        function sendRechargeToWhatsApp() {
+            const amount = document.getElementById('rechargeAmount').value || "100000";
+            const txnId = document.getElementById('rechargeTxnId').value || "TXN-XXXXXX";
+
+            const msg = 
+                `*إشعار شحن محفظة شام كاش - متجر المرام*%0A` +
+                `------------------------------------%0A` +
+                `💵 *المبلغ المحول:* ${Number(amount).toLocaleString('ar-SY')} ل.س%0A` +
+                `🔢 *رقم العملية (Ref ID):* ${txnId}%0A` +
+                `📎 *ملاحظة:* تم إرفاق صورة إشعار التحويل من تطبيق شام كاش.%0A` +
+                `------------------------------------%0A` +
+                `يرجى تأكيد قيد الشحن في الحساب.`;
+
+            window.open(`https://wa.me/${STORE_WHATSAPP_NUMBER}?text=${msg}`, '_blank');
+        }
+
+        // ----------------------------------------------------
+        // PRODUCT DETAILS MODAL
+        // ----------------------------------------------------
+        function openProductModal(id) {
+            const p = PRODUCTS.find(item => item.id === id);
+            if (!p) return;
+
+            document.getElementById('modalImg').src = p.image;
+            document.getElementById('modalCatBadge').innerText = p.category;
+            document.getElementById('modalBrand').innerText = p.brand;
+            document.getElementById('modalTitle').innerText = p.name;
+            document.getElementById('modalPrice').innerText = formatCurrency(p.price);
+            document.getElementById('modalOldPrice').innerText = p.oldPrice ? formatCurrency(p.oldPrice) : '';
+            document.getElementById('modalDesc').innerText = p.description;
+            document.getElementById('modalUsage').innerText = p.usage;
+            document.getElementById('modalIngredients').innerText = p.ingredients;
+            document.getElementById('modalRatingText').innerText = `${p.rating} ★`;
+
+            // Star icons
+            let stars = '';
+            for (let i = 0; i < 5; i++) {
+                stars += '<i class="fa-solid fa-star"></i>';
+            }
+            document.getElementById('modalStars').innerHTML = stars;
+
+            const addBtn = document.getElementById('modalAddToCartBtn');
+            addBtn.onclick = function() {
+                addToCart(p.id);
+                closeProductModal();
+            };
+
+            const modal = document.getElementById('productModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeProductModal() {
+            const modal = document.getElementById('productModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // ----------------------------------------------------
+        // WISHLIST FUNCTIONALITY
+        // ----------------------------------------------------
+        function toggleWishlist(id) {
+            const index = wishlist.indexOf(id);
+            if (index > -1) {
+                wishlist.splice(index, 1);
+                showToast('تمت الإزالة من المفضلة', 'info');
+            } else {
+                wishlist.push(id);
+                showToast('أضيف إلى قائمة المفضلة ❤️', 'success');
+            }
+            localStorage.setItem('almaram_v2_wishlist', JSON.stringify(wishlist));
+            updateWishlistUI();
+            renderProducts();
+        }
+
+        function updateWishlistUI() {
+            document.getElementById('wishlistBadge').innerText = wishlist.length;
+            const container = document.getElementById('wishlistContainer');
+            if (wishlist.length === 0) {
+                container.innerHTML = '<p class="text-xs text-gray-400 text-center py-6">قائمة مفضلاتكِ فارغة حالياً</p>';
+                return;
+            }
+
+            const favProducts = PRODUCTS.filter(p => wishlist.includes(p.id));
+            container.innerHTML = favProducts.map(p => `
+                <div class="flex items-center justify-between p-2 rounded-xl bg-pink-50/50 border border-pink-100 gap-2 text-xs">
+                    <img src="${p.image}" alt="${p.name}" class="w-10 h-10 object-cover rounded-lg">
+                    <div class="flex-1 truncate">
+                        <span class="font-bold text-gray-900 block truncate">${p.name}</span>
+                        <span class="font-mono text-brand-700 font-bold">${formatCurrency(p.price)}</span>
+                    </div>
+                    <button onclick="addToCart(${p.id})" class="px-2.5 py-1 bg-brand-600 text-white rounded-lg text-[10px] font-bold">شراء</button>
+                    <button onclick="toggleWishlist(${p.id})" class="text-rose-500 hover:text-rose-700"><i class="fa-solid fa-trash-can"></i></button>
+                </div>
+            `).join('');
+        }
+
+        function openWishlistModal() {
+            updateWishlistUI();
+            const modal = document.getElementById('wishlistModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeWishlistModal() {
+            const modal = document.getElementById('wishlistModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // ----------------------------------------------------
+        // UTILITIES: TOAST & CLIPBOARD
+        // ----------------------------------------------------
+        function showToast(msg, type = 'success') {
+            const toast = document.getElementById('toastNotification');
+            const msgEl = document.getElementById('toastMsg');
+            const iconEl = document.getElementById('toastIcon');
+
+            msgEl.innerText = msg;
+            if (type === 'success') {
+                iconEl.className = "fa-solid fa-circle-check text-emerald-400";
+            } else if (type === 'error') {
+                iconEl.className = "fa-solid fa-circle-exclamation text-rose-400";
+            } else {
+                iconEl.className = "fa-solid fa-circle-info text-sky-400";
+            }
+
+            toast.classList.remove('opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'pointer-events-none');
+            }, 3000);
+        }
+
+        function copyToClipboard(text, msg) {
+            const input = document.createElement('input');
+            document.body.appendChild(input);
+            input.value = text;
+            input.select();
+            document.execCommand('copy');
+            document.body.removeChild(input);
+            showToast(msg, 'success');
+        }
+    </script>
+</body>
+</html>
